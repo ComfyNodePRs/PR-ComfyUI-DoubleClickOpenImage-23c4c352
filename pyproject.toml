@@ -1,0 +1,15 @@
+# pyproject.toml
+[project]
+name = "comfyui-doubleclickopenimage" # Unique identifier for your node. Immutable after creation.
+description = "Allows you to double-click on the thumbnail of a node to open the full-size image in a new tab."
+version = "0.0.1" # Custom node version. Must be semantically versioned.
+license = { file = "LICENSE.txt" }
+dependencies  = [] # Filled in from requirements.txt
+
+[project.urls]
+Repository = "https://github.com/SparknightLLC/ComfyUI-DoubleClickOpenImage"
+
+[tool.comfy]
+PublisherId = "sparknight" # TODO (fill in Publisher ID from Comfy Registry Website).
+DisplayName = "ComfyUI-DoubleClickOpenImage" # Display name for the Custom Node. Can be changed later.
+Icon = "https://example.com/icon.png" # SVG, PNG, JPG or GIF (MAX. 800x400px)
